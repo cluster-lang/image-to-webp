@@ -1,7 +1,7 @@
 *.webp
 !tests/fixtures/*.webp
+!image-test/outputs/*.webp
 src/cl-binary/
-image-test/
 node_modules/
 .DS_Store
 Thumbs.db
