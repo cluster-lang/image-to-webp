@@ -1,0 +1,16 @@
+[package]
+name = "image-to-webp"
+version = "1.0.0"
+edition = "2026"
+description = "Pure Cluster image to WebP converter: interactive compression wizard, presets, batch mode, native image inspection, and JSON reports."
+
+[build]
+entry = "src/main.cl"
+optimization = "O3"
+target = "native"
+output = "bin/cluster-image-to-webp"
+
+[dependencies]
+sysutil = "std/sysutil"
+strings = "std/strings"
+sys = "std/sys"
