@@ -1,5 +1,7 @@
 # cluster-image-to-webp
 
+> **Status:** This project is under active development — new features will be continuously added over time, and it is **ready for testing and real-world use**.
+
 > **OS Requirement:** **Debian 12/13 or Linux OS required** (macOS and Windows binaries will be added soon).
 >
 > **Project Status:** Work in Progress — actively developed and continuously adding new codecs, optimizations, and features.
