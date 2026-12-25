@@ -1,16 +1,16 @@
 // Pure-Cluster image decoder + WebP encoder backend (zero external dependencies).
 
-import "std/sysutil.cl"
-import "src/paths.cl"
-import "src/image.cl"
-import "src/decpng.cl"
-import "src/decjpg.cl"
-import "src/decgif.cl"
-import "src/decbmp.cl"
-import "src/dectiff.cl"
-import "src/decwebp.cl"
-import "src/resize.cl"
-import "src/encwebp.cl"
+import std.sysutil
+import src.paths
+import src.image
+import src.decpng
+import src.decjpg
+import src.decgif
+import src.decbmp
+import src.dectiff
+import src.decwebp
+import src.resize
+import src.encwebp
 
 model EncoderCfg:
     cwebp_cmd: string := ""

@@ -1,12 +1,12 @@
 // Interactive wizard: asks for image path, compression preset/quality,
 // max width, output destination and overwrite preference.
 
-import "std/sysutil.cl"
-import "std/strings.zk"
-import "src/paths.cl"
-import "src/options.cl"
-import "src/report.cl"
-import "src/pipeline.cl"
+import std.sysutil
+import std.strings
+import src.paths
+import src.options
+import src.report
+import src.pipeline
 
 fn in_raw(s: string):
     n := string_length(s)

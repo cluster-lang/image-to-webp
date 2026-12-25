@@ -1,13 +1,13 @@
 // Conversion pipeline: single file and recursive folder batch conversion.
 
-import "std/sysutil.cl"
-import "std/sys.cl"
-import "src/paths.cl"
-import "src/options.cl"
-import "src/files.cl"
-import "src/inspect.cl"
-import "src/encoder.cl"
-import "src/report.cl"
+import std.sysutil
+import std.sys
+import src.paths
+import src.options
+import src.files
+import src.inspect
+import src.encoder
+import src.report
 
 extern fn fork() -> i32
 extern fn waitpid(pid: i32, status: ptr, options: i32) -> i32

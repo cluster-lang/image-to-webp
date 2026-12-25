@@ -2,8 +2,8 @@
 // Detects common formats and reads width/height directly from file headers
 // without spawning identify/file tools.
 
-import "std/sysutil.cl"
-import "src/paths.cl"
+import std.sysutil
+import src.paths
 
 model ImageInfo:
     format: string

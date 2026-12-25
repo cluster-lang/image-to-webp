@@ -1,7 +1,7 @@
 // Human-readable and JSON reporting helpers for image-to-webp.
 
-import "src/options.cl"
-import "src/paths.cl"
+import src.options
+import src.paths
 
 model Summary:
     total: int := 0

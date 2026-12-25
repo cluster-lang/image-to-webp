@@ -1,11 +1,11 @@
 // Pure Cluster unit tests for image-to-webp core modules.
 
-import "std/sysutil.cl"
-import "src/paths.cl"
-import "src/files.cl"
-import "src/inspect.cl"
-import "src/options.cl"
-import "src/report.cl"
+import std.sysutil
+import src.paths
+import src.files
+import src.inspect
+import src.options
+import src.report
 
 fn check_eq(label: string, got: string, want: string) -> int:
     if got != want:

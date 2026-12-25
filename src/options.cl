@@ -1,7 +1,7 @@
 // CLI options, compression presets and validation for image-to-webp.
 
-import "std/sysutil.cl"
-import "src/paths.cl"
+import std.sysutil
+import src.paths
 
 model Options:
     input: string := ""

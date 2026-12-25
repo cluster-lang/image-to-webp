@@ -1,9 +1,9 @@
 // Entry point for cluster-image-to-webp (pure Cluster).
 
-import "std/sysutil.cl"
-import "src/options.cl"
-import "src/pipeline.cl"
-import "src/interactive.cl"
+import std.sysutil
+import src.options
+import src.pipeline
+import src.interactive
 
 fn print_usage():
     put "cluster-image-to-webp (Cluster) - convert images to compressed WebP"

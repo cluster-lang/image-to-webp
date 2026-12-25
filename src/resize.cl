@@ -1,6 +1,6 @@
 // Pure-Cluster high-quality image downscaler (bilinear / area-box resampling).
 
-import "src/image.cl"
+import src.image
 
 fn img_resize_max_width(src: RawImage, max_w: int) -> RawImage:
     if src.ok == 0 or max_w <= 0 or src.width <= max_w:
